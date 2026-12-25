@@ -1,0 +1,473 @@
+/* =========================================================
+   Phase 1: Core Styles — Narayan Choudhary Portfolio
+   ========================================================= */
+
+:root {
+  --bg-light: #ffffff;
+  --bg-peach: #f7cba8;
+  --bg-peach-soft: #fae0c8;
+  --bg-dark: #4f5559;
+  --bg-footer: #3b4043;
+
+  --text-dark: #181818;
+  --text-muted: #4a4a4a;
+  --text-light: #f4f4f4;
+
+  --accent-orange: #f28c4b;
+  --border-subtle: rgba(0, 0, 0, 0.08);
+  --shadow-card: 0 8px 24px rgba(0, 0, 0, 0.12);
+
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --container-width: 1120px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--text-dark);
+  background-color: var(--bg-light);
+  line-height: 1.6;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-width);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 6px;
+  background: var(--text-dark);
+  color: var(--bg-light);
+  font-family: var(--font-serif);
+  font-size: 1rem;
+}
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.main-nav a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  color: var(--text-dark);
+}
+
+/* Hero Section */
+.hero-section {
+  background: linear-gradient(155deg, #f2904d 0%, #f7cba8 60%, #fbe2cb 100%);
+  padding: 72px 0;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 4.25rem;
+  line-height: 1.05;
+  margin-bottom: 24px;
+  color: var(--text-dark);
+}
+
+.hero-roles {
+  list-style: disc;
+  padding-left: 24px;
+  font-size: 1.35rem;
+  font-weight: 600;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.hero-media {
+  display: flex;
+  justify-content: center;
+}
+
+/* Photo Placeholders */
+.photo-frame {
+  background: linear-gradient(145deg, #2d3134, #484e52);
+  color: var(--text-light);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+  border: 4px solid rgba(255, 255, 255, 0.5);
+}
+
+.photo-circle {
+  width: 320px;
+  height: 320px;
+  border-radius: 50%;
+}
+
+.photo-rounded {
+  width: 100%;
+  max-width: 460px;
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-lg);
+}
+
+.placeholder-label {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 4px;
+}
+
+.placeholder-hint {
+  font-size: 0.78rem;
+  opacity: 0.75;
+  font-family: monospace;
+}
+
+/* Shared Section Surfaces */
+.section-peach {
+  background-color: var(--bg-peach);
+}
+
+.section-light {
+  background-color: var(--bg-light);
+}
+
+.section-dark {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+.section-heading {
+  font-family: var(--font-serif);
+  font-size: 2.75rem;
+  line-height: 1.15;
+  margin-bottom: 32px;
+}
+
+/* About Section */
+.about-section {
+  padding: 72px 0;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.about-bio {
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+  max-width: 48ch;
+}
+
+.spec-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.about-specializations ul {
+  list-style: disc;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.about-media {
+  display: flex;
+  justify-content: center;
+}
+
+/* Softwares Section */
+.softwares-section {
+  padding: 64px 0;
+}
+
+.softwares-heading {
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  margin-bottom: 32px;
+}
+
+.software-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 24px;
+}
+
+.software-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.software-badge {
+  width: 76px;
+  height: 76px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.85rem;
+  font-weight: 700;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.14);
+}
+
+.badge-ai {
+  background: #330000;
+  color: #ff9a00;
+  border: 2px solid #ff9a00;
+}
+
+.badge-ps {
+  background: #001e36;
+  color: #31a8ff;
+  border: 2px solid #31a8ff;
+}
+
+.badge-ae {
+  background: #00005b;
+  color: #9999ff;
+  border: 2px solid #9999ff;
+}
+
+.badge-id {
+  background: #49021f;
+  color: #ff3366;
+  border: 2px solid #ff3366;
+}
+
+.badge-pr {
+  background: #00005b;
+  color: #9999ff;
+  border: 2px solid #9999ff;
+}
+
+.software-name {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* Portfolio Sections */
+.portfolio-section {
+  padding: 68px 0;
+}
+
+.work-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.work-grid-3 {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.work-grid-4 {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.work-grid-2 {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.work-grid-2-centered {
+  grid-template-columns: repeat(2, minmax(220px, 300px));
+  justify-content: center;
+}
+
+.work-grid-video {
+  grid-template-columns: 1fr 1fr 1.6fr;
+}
+
+.work-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.work-card {
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  background: #23272a;
+}
+
+.work-thumb {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+  color: var(--text-light);
+  background: linear-gradient(145deg, #2b3035, #3f464d);
+}
+
+.work-portrait .work-thumb {
+  aspect-ratio: 3 / 4;
+}
+
+.work-tall .work-thumb {
+  aspect-ratio: 9 / 14;
+}
+
+.work-landscape .work-thumb {
+  aspect-ratio: 16 / 9;
+}
+
+.work-wide .work-thumb {
+  aspect-ratio: 16 / 10;
+  height: 100%;
+}
+
+.work-square .work-thumb {
+  aspect-ratio: 1 / 1;
+}
+
+.work-video-thumb {
+  background: linear-gradient(145deg, #1d2023, #31373d);
+}
+
+.play-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  margin-bottom: 12px;
+  font-size: 1rem;
+  padding-left: 3px;
+}
+
+.featured-invite {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+.work-invite {
+  width: 100%;
+  max-width: 720px;
+}
+
+.work-invite .work-thumb {
+  aspect-ratio: 16 / 9;
+}
+
+/* Footer */
+.site-footer {
+  background-color: var(--bg-footer);
+  color: var(--text-light);
+  padding: 40px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-inner {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.contact-list {
+  list-style: disc;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 0.95rem;
+}
+
+.contact-list a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.contact-list a:hover {
+  color: var(--bg-peach);
+}
+
+.footer-copy {
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
